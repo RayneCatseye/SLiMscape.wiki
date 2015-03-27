@@ -19,3 +19,7 @@ It has no mandatory inputs other than a selection of graph nodes or a run ID. If
 **Miscellaneous Options**
 - Walltime is the maximum runtime of a single run.
 - Custom parameters is used to add other command line arguments which can be found <a href="http://rest.slimsuite.unsw.edu.au/slimfinder">here</a>.
+
+
+###Sample Output:
+![Sample Output](https://raw.githubusercontent.com/RayneCatseye/SLiMscape/master/wikiImages/SlimfinderOutput.png)
