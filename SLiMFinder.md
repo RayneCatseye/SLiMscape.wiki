@@ -1,0 +1,21 @@
+##SLiMProb
+
+![SLiMProb Input tree; follow any one branch.](https://raw.githubusercontent.com/RayneCatseye/SLiMscape/master/wikiImages/Slimprob%20inputs.jpg)
+
+SLiMProb searches the protein sequences of the selected nodes for occurrences of a specified regular expressions; useful for locating new instances of a motif found using SLiMFinder (e.g. R[SFYW].S.P). Conventions as used in the program can be found <a href="http://en.wikipedia.org/wiki/Sequence_motif#Motif_Representation">here</a>.
+
+SLiMProb has one input; a SLiM to be searched for in the nodes selected on the graph. To run SLiMProb you must provide a regular expressions in the motifs box and select one or more nodes. Alternatively, if you know the run ID of a previous search, you can instead input that to the Run ID textbox.
+
+If the motif is found, the colour and shape of the target node will change.
+
+###SLiMProb Options
+
+**Masking**
+- Disorder Masking is used to mask residues which have an IUPred disorder score of less than 0.3
+- Conservation Masking is used to mask residues which have a relative local conservation score of less than X.
+
+**SLiMChance**
+- Probability Cutoff is the cutoff for returned motifs.
+
+**Custom Parameters**
+- Custom parameters can be used to add other command line arguments which can be found <a href="http://rest.slimsuite.unsw.edu.au/slimprob">here</a>.
