@@ -19,3 +19,7 @@ If the motif is found, the colour and shape of the target node will change.
 
 **Custom Parameters**
 - Custom parameters can be used to add other command line arguments which can be found <a href="http://rest.slimsuite.unsw.edu.au/slimprob">here</a>.
+
+
+###Sample Output
+![Sample SLiMProb output, given the input motif of L.C.E](https://raw.githubusercontent.com/RayneCatseye/SLiMscape/master/wikiImages/SlimprobOutput.png)
