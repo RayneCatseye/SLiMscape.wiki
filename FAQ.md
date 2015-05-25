@@ -1,6 +1,6 @@
 **Q: I can't seem to do more than one run in a session; why is this?**
 
-When you perform a run, the run ID textbox is filled with the ID of that run. When you try to then input a different run (e.g. by selecting a different set of nodes), this previous run is read instead of the nodes. Deleting the Run ID from the Run ID box will solve this problem.
+When you perform a run, the run ID textbox is filled with the ID of that run. When you try to then input a different run (e.g. by selecting a different set of nodes or inputting some Uniprot IDs), _this previous run is read_ instead of the nodes/IDs. Deleting the Run ID from the Run ID box will solve this problem.
 
 
 **Q: My runs are returning an error, but I know that there are SLiMs present. What's going on?**
