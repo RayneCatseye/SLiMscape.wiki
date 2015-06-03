@@ -3,6 +3,11 @@
 Once a run is completed, nodes which have SLiMs will change to red diamonds to indicate this; the darker shade of red means that there is more than one SLiM in the node.
 
 
+**Q: I did a run, but I only got one node in the graph produced. What went wrong?**
+
+When a run is completed, the graph produced doesn't have a layout so all the nodes are stacked on top of one another. Going to the "Layout" tab and selecting a layout will change the configuration of the graph nodes (and make them appear).
+
+
 **Q: My runs are returning an error, but I know that there are SLiMs present. What's going on?**
 
 There are several possible reasons for this:
