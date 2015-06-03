@@ -21,7 +21,7 @@ QSLiMFinder requires a "Query" input; the Uniprot ID or Accession Number for the
 
 ###Results
 
-Results for SLiMFinder are displayed in two panels:
+Results for QSLiMFinder are displayed in two panels:
 
 **Main Results Panel** contains:
 - Rank: Rank of the motifs found, from most to least common.
