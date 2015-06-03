@@ -21,5 +21,28 @@ It has no mandatory inputs other than a selection of graph nodes or a run ID. If
 - Custom parameters is used to add other command line arguments which can be found <a href="http://rest.slimsuite.unsw.edu.au/slimfinder">here</a>.
 
 
+###Results
+
+Results for SLiMFinder are displayed in two panels:
+
+**Main Results Panel** contains:
+- Rank: Rank of the motifs found, from most to least common.
+- Sig: Motif significance value.
+- Pattern: Regex of the motif found.
+- IC: Information content of the motif.
+- OCC: Enrichment score for the occurence(s).
+- Support: Number of sequences the motif occurs in (no distinction made between motifs with multiple occurences).
+- UP: Unrelated proteins the motif occurs in.z
+
+**OCC Panel** contains:
+- Pattern: Regex of the motif found.
+- Sig: Motif significance value.
+- Seq: The name of the sequence.
+- Start\_Pos: The start position of the sequence.
+
+On the graph, nodes possessing SLiMs will become red diamonds. If multiple SLiMs are present in a single node, that node will be a darker shade of red.
+
+Further results can be obtained on the internet, at the URL: `http://rest.slimsuite.unsw.edu.au/retrieve&jobid={jobid produced when the run is performed}`. Alternatively, there is a button at the bottom of the results panel which will open the above link in your browser.
+
 ###Sample Output:
 ![Sample Output](https://raw.githubusercontent.com/RayneCatseye/SLiMscape/master/wikiImages/SlimfinderOutput.png)
